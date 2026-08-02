@@ -1,0 +1,43 @@
+# =========================
+# Frontend - React / Node
+# =========================
+
+packers-movers-Frontendmanagement-system/node_modules/
+packers-movers-Frontendmanagement-system/dist/
+packers-movers-Frontendmanagement-system/build/
+
+# =========================
+# Backend - Java / Maven
+# =========================
+
+packers-movers-backend/target/
+
+# =========================
+# IDE files
+# =========================
+
+.classpath
+.project
+.settings/
+.vscode/
+.idea/
+
+# =========================
+# Environment files
+# =========================
+
+.env
+*.env
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db

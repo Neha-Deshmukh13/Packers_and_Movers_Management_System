@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  @apply bg-paper text-ink font-body;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #adc1d9 transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #adc1d9;
+  border-radius: 999px;
+}
+
+:focus-visible {
+  outline: 2px solid #f4a300;
+  outline-offset: 2px;
+}
+
+.route-line {
+  background-image: repeating-linear-gradient(to bottom, #294a6d 0, #294a6d 6px, transparent 6px, transparent 13px);
+  width: 2px;
+}
+
+.card {
+  @apply bg-white rounded-xl border border-navy-100 shadow-sm;
+}
+
+.badge {
+  @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold tracking-wide;
+}
